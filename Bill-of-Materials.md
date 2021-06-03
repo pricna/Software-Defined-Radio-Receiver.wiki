@@ -1,3 +1,8 @@
+Easy access to our Bill of Materials, this can also be found [here](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Project%20Files/bom/SDR_Receiver_BOM.html) in our repository! This version has been modified slightly.
+
+## Table:
+
+
 |    | References                                                                                | Value                                                    | Footprint                                | Quantity |
 |----|-------------------------------------------------------------------------------------------|----------------------------------------------------------|------------------------------------------|----------|
 | 1  | C1, C2, C3, C5, C6, C8, C9, C10, C16, C17, C22, C27                                       | .1uF                                                     | C_0805                                   | 12       |
