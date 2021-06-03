@@ -3,4 +3,4 @@
 ## Tayloe Mixer ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Tayloe_Mixer.png)
 ## Voltage Smoother ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Voltage_Smoother.png)
 ## Local Oscillator ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Si5351_Local_Oscillator.png)
-## Voltage Convertor ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Adafruit_Voltage_Converter.png)
+## Voltage Converter ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Adafruit_Voltage_Converter.png)
