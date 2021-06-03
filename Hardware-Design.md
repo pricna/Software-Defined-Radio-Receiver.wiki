@@ -1,1 +1,6 @@
-*Need to add descriptions of the various parts of the schematic
+## Bandpass Filter ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Butterworth_Bandpass_Filter.png)
+## Instrumentation Amplifier ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Instrumentation_Amplifiers.png)
+## Tayloe Mixer ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Tayloe_Mixer.png)
+## Voltage Smoother ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Voltage_Smoother.png)
+## Local Oscillator ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Si5351_Local_Oscillator.png)
+## Voltage Convertor ![](https://github.com/pricna/Software-Defined-Radio-Receiver/blob/main/Images/Schematic%20Sections/Schematic_Adafruit_Voltage_Converter.png)
